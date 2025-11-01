@@ -1,0 +1,36 @@
+import 'dart:io';
+
+main(){
+  var amount = 200000000000000;
+  if (amount >= 1000){
+    print("Car a jabo");
+  }
+  else if(amount  >= 500){
+    print("Bike a jabo");
+
+  }else if(amount >= 20000){
+    print("Rikshay jabo");
+  }else{
+    print("Jaboi na");
+  }
+
+  print("Enter your name : ");
+  
+    String ? Username = stdin.readLineSync();
+  
+print("Enter your Password : ");
+  String ? Password = stdin.readLineSync();
+  
+  if (Username =="Toufik" && Password == "123456")
+  {
+    print("Conratulation Login Successful☑☑");
+  } else if (Username != "Toufik" && Password == "123456"){
+    print("Your password is correct \n  Try again username");
+  }else if (Username == "Toufik" && Password !="123456"){
+  print("Your name is correct \n Try again correct password");
+  }else{
+    print("Wrong information❌❌ Try again...");
+  }
+
+
+}
